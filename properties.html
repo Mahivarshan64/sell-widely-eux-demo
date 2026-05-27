@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Properties — Sell Widely | Nagercoil Real Estate</title>
+  <meta name="description" content="Browse 12+ verified property listings in Nagercoil — apartments, villas, plots, and commercial spaces. Every listing is priced transparently." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar solid" id="navbar">
+  <div class="container">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <img src="assets/sell widely logo.png" alt="Sell Widely" class="navbar__logo-img" />
+      </a>
+      <div class="navbar__nav">
+        <a href="index.html">Home</a>
+        <a href="properties.html" class="active">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="navbar__cta">
+        <a href="https://wa.me/919047373373?text=Hi%2C%20I%27m%20browsing%20your%20property%20listings.%20Can%20you%20help%20me%3F" target="_blank" class="btn btn-whatsapp btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="navbar__hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+
+<div class="navbar__mobile" id="mobileMenu">
+  <span class="navbar__mobile-close" id="mobileClose">✕</span>
+  <a href="index.html">Home</a>
+  <a href="properties.html">Properties</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero page-hero--gray">
+  <div class="container">
+    <div class="page-hero__content">
+      <span class="section-label">12+ Active Listings</span>
+      <h1 class="page-hero__title">All Properties</h1>
+      <p class="page-hero__subtitle">Apartments, villas, plots, and commercial spaces — all verified, all in Nagercoil.</p>
+      <div class="page-hero__breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Properties</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LISTINGS -->
+<section class="section section--gray" style="padding-top: 2rem;">
+  <div class="container">
+
+    <!-- Filters -->
+    <div class="filter-bar animate-on-scroll">
+      <div class="filter-bar__row">
+        <button class="filter-tab active" data-filter="all">All (12)</button>
+        <button class="filter-tab" data-filter="Apartment">Apartments</button>
+        <button class="filter-tab" data-filter="Villa">Villas</button>
+        <button class="filter-tab" data-filter="Plot">Plots &amp; Land</button>
+        <button class="filter-tab" data-filter="Commercial">Commercial</button>
+      </div>
+    </div>
+
+    <div class="properties-grid" id="allPropertiesGrid">
+
+      <!-- Property 1 -->
+      <div class="property-card animate-on-scroll" data-type="Apartment">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=75" alt="3 BHK Luxury Apartment" loading="lazy" />
+          <span class="property-card__badge property-card__badge--gold">Featured</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions">
+              <button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="1">Quick View</button>
+            </div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹65 Lakhs</div>
+          <div class="property-card__title">3 BHK Luxury Apartment</div>
+          <div class="property-card__location">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Nagercoil Town Center
+          </div>
+          <div class="property-card__specs">
+            <span class="property-card__spec"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>3 BHK</span>
+            <span class="property-card__spec"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 21V8a2 2 0 012-2h12a2 2 0 012 2v13"/></svg>1,450 sq.ft</span>
+            <span class="property-card__spec"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l3 3"/></svg>Ready</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="1">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Nagercoil%20Town%20Center.%20Price%3A%20%E2%82%B965%20Lakhs." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 2 -->
+      <div class="property-card animate-on-scroll animate-delay-1" data-type="Villa">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700&q=75" alt="Luxury Villa" loading="lazy" />
+          <span class="property-card__badge">Premium</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="2">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹1.2 Crore</div>
+          <div class="property-card__title">Luxury Villa with Garden</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Marthandam Road</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>4 BHK</span>
+            <span class="property-card__spec"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 21V8a2 2 0 012-2h12a2 2 0 012 2v13"/></svg>2,800 sq.ft</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="2">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20I%27m%20interested%20in%20the%20Luxury%20Villa%20in%20Marthandam%20Road.%20Price%3A%20%E2%82%B91.2%20Crore." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 3 -->
+      <div class="property-card animate-on-scroll animate-delay-2" data-type="Plot">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700&q=75" alt="Plot" loading="lazy" />
+          <span class="property-card__badge property-card__badge--green">DTCP Approved</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="3">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹28 Lakhs</div>
+          <div class="property-card__title">DTCP Residential Plot</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Colachel Highway</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">2,400 sq.ft</span>
+            <span class="property-card__spec">Clear Title</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="3">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%20Residential%20Plot%2C%20Colachel%20Highway.%20Price%3A%20%E2%82%B928%20Lakhs." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 4 -->
+      <div class="property-card animate-on-scroll" data-type="Commercial">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=75" alt="Commercial Space" loading="lazy" />
+          <span class="property-card__badge property-card__badge--gold">High ROI</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="4">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹45 Lakhs</div>
+          <div class="property-card__title">Prime Commercial Shop Space</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Main Road, Nagercoil</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">750 sq.ft</span>
+            <span class="property-card__spec">Ground Floor</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="4">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%20Commercial%20Shop%20on%20Main%20Road.%20Price%3A%20%E2%82%B945%20Lakhs." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 5 -->
+      <div class="property-card animate-on-scroll animate-delay-1" data-type="Apartment">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=700&q=75" alt="2 BHK Flat" loading="lazy" />
+          <span class="property-card__badge">Best Value</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="5">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹38 Lakhs</div>
+          <div class="property-card__title">2 BHK Modern Flat</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Kanyakumari Road</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">2 BHK</span>
+            <span class="property-card__spec">980 sq.ft</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="5">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%202%20BHK%20Flat%20on%20Kanyakumari%20Road.%20Price%3A%20%E2%82%B938%20Lakhs." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 6 -->
+      <div class="property-card animate-on-scroll animate-delay-2" data-type="Villa">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=700&q=75" alt="Waterfront Villa" loading="lazy" />
+          <span class="property-card__badge property-card__badge--gold">Rare Find</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="6">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹2.5 Crore</div>
+          <div class="property-card__title">Waterfront Sea-Facing Villa</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Kanyakumari Coastal Road</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">5 BHK</span>
+            <span class="property-card__spec">5,200 sq.ft</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="6">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%20Waterfront%20Villa%20on%20Kanyakumari%20Coastal%20Road.%20Price%3A%20%E2%82%B92.5%20Crore." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 7 -->
+      <div class="property-card animate-on-scroll" data-type="Plot">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=700&q=75" alt="Farm Land" loading="lazy" />
+          <span class="property-card__badge">Investment</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="7">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹18 Lakhs</div>
+          <div class="property-card__title">Agricultural Farm Land</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Agastheeswaram</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">10,000 sq.ft</span>
+            <span class="property-card__spec">Patta Docs</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="7">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%20Farm%20Land%20in%20Agastheeswaram.%20Price%3A%20%E2%82%B918%20Lakhs." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 8 -->
+      <div class="property-card animate-on-scroll animate-delay-1" data-type="Commercial">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700&q=75" alt="Office Space" loading="lazy" />
+          <span class="property-card__badge property-card__badge--green">New Listing</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="8">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹85 Lakhs</div>
+          <div class="property-card__title">Modern Office Complex</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Bypass Road, Nagercoil</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">2,100 sq.ft</span>
+            <span class="property-card__spec">1st Floor</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="8">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%20Office%20Complex%20on%20Bypass%20Road.%20Price%3A%20%E2%82%B985%20Lakhs." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 9 -->
+      <div class="property-card animate-on-scroll animate-delay-2" data-type="Apartment">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=700&q=75" alt="Premium Apartment" loading="lazy" />
+          <span class="property-card__badge property-card__badge--gold">Pre-Launch</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="9">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹95 Lakhs</div>
+          <div class="property-card__title">4 BHK Premium Apartment</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Civil Lines, Nagercoil</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">4 BHK</span>
+            <span class="property-card__spec">2,100 sq.ft</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="9">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%204%20BHK%20Apartment%20in%20Civil%20Lines.%20Price%3A%20%E2%82%B995%20Lakhs." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 10 -->
+      <div class="property-card animate-on-scroll" data-type="Villa">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=700&q=75" alt="Duplex Villa" loading="lazy" />
+          <span class="property-card__badge">Popular</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="10">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹78 Lakhs</div>
+          <div class="property-card__title">3 BHK Duplex Villa</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Thuckalay Road</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">3 BHK Duplex</span>
+            <span class="property-card__spec">1,900 sq.ft</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="10">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%20Duplex%20Villa%20on%20Thuckalay%20Road.%20Price%3A%20%E2%82%B978%20Lakhs." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 11 -->
+      <div class="property-card animate-on-scroll animate-delay-1" data-type="Plot">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1504615755583-2916b52192a3?w=700&q=75" alt="Corner Plot" loading="lazy" />
+          <span class="property-card__badge property-card__badge--gold">Corner Plot</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="11">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹32 Lakhs</div>
+          <div class="property-card__title">Residential Corner Plot</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Kottar, Nagercoil</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">2,000 sq.ft</span>
+            <span class="property-card__spec">2-Road Facing</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="11">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%20Corner%20Plot%20in%20Kottar.%20Price%3A%20%E2%82%B932%20Lakhs." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 12 -->
+      <div class="property-card animate-on-scroll animate-delay-2" data-type="Commercial">
+        <div class="property-card__image">
+          <img src="https://images.unsplash.com/photo-1464082354059-27db6ce50048?w=700&q=75" alt="Showroom" loading="lazy" />
+          <span class="property-card__badge property-card__badge--gold">Prime Location</span>
+          <div class="property-card__overlay">
+            <div class="property-card__quick-actions"><button class="btn btn-primary btn-sm" style="flex:1;" data-open-modal="12">Quick View</button></div>
+          </div>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">₹1.1 Crore</div>
+          <div class="property-card__title">Large Showroom Space</div>
+          <div class="property-card__location"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Central Market Area</div>
+          <div class="property-card__specs">
+            <span class="property-card__spec">3,500 sq.ft</span>
+            <span class="property-card__spec">G + Mezzanine</span>
+          </div>
+          <div class="property-card__actions">
+            <button class="btn btn-outline-navy btn-sm" data-open-modal="12">View Details</button>
+            <a href="https://wa.me/919047373373?text=Hi%2C%20interested%20in%20Showroom%20Space%20in%20Central%20Market%20Area.%20Price%3A%20%E2%82%B91.1%20Crore." target="_blank" class="btn btn-whatsapp btn-sm">Inquire</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.properties-grid -->
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-section__inner animate-on-scroll">
+      <span class="section-label">Can't Find What You Need?</span>
+      <h2 class="cta-section__title">Tell Us What You're Looking For</h2>
+      <p class="cta-section__subtitle">We have off-market listings not published here. WhatsApp us your requirements and we'll match you within 24 hours.</p>
+      <div class="cta-section__actions">
+        <a href="https://wa.me/919047373373?text=Hi%2C%20I%20have%20specific%20property%20requirements%20in%20Nagercoil.%20Can%20you%20help%20me%3F" target="_blank" class="btn btn-whatsapp btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Send Requirements
+        </a>
+        <a href="contact.html" class="btn btn-outline btn-lg">Fill Contact Form</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand-name">SELL <span>WIDELY</span></div>
+        <p class="footer__brand-desc">Nagercoil's trusted real estate partner. 100+ deals closed. Zero compromise on trust.</p>
+        <div class="footer__social">
+          <a href="https://instagram.com/sellwidely" target="_blank" class="footer__social-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://wa.me/919047373373" target="_blank" class="footer__social-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__col-title">Quick Links</div>
+        <div class="footer__links">
+          <a href="index.html">Home</a>
+          <a href="properties.html">All Properties</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__col-title">Property Types</div>
+        <div class="footer__links">
+          <a href="properties.html">Apartments</a>
+          <a href="properties.html">Villas</a>
+          <a href="properties.html">Plots &amp; Land</a>
+          <a href="properties.html">Commercial</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__col-title">Contact</div>
+        <div class="footer__contact-item">
+          <svg class="footer__contact-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.82a19.79 19.79 0 01-3.07-8.68A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.2 6.2l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          +91 9047 373 373
+        </div>
+        <div class="footer__contact-item">
+          <svg class="footer__contact-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Nagercoil, Tamil Nadu
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copyright">© 2024 <span>Sell Widely</span>. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-backdrop" id="propertyModal">
+  <div class="modal">
+    <div class="modal__header">
+      <h4 style="font-family:var(--font-heading); font-weight:700;">Property Details</h4>
+      <div class="modal__close">✕</div>
+    </div>
+    <div class="modal__image"><img src="" alt="" /></div>
+    <div class="modal__body">
+      <div class="modal__price">₹—</div>
+      <div class="modal__title">—</div>
+      <div class="modal__location">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="color:var(--gold)"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>—</span>
+      </div>
+      <div class="modal__specs-row">
+        <div class="modal__spec"><div class="modal__spec-label">Area</div><div class="modal__spec-value" data-modal-area>—</div></div>
+        <div class="modal__spec"><div class="modal__spec-label">Type</div><div class="modal__spec-value" data-modal-type>—</div></div>
+        <div class="modal__spec"><div class="modal__spec-label">Config</div><div class="modal__spec-value" data-modal-bhk>—</div></div>
+        <div class="modal__spec"><div class="modal__spec-label">Floor</div><div class="modal__spec-value" data-modal-floor>—</div></div>
+        <div class="modal__spec"><div class="modal__spec-label">Facing</div><div class="modal__spec-value" data-modal-facing>—</div></div>
+        <div class="modal__spec"><div class="modal__spec-label">Status</div><div class="modal__spec-value" data-modal-status>—</div></div>
+      </div>
+      <p class="modal__desc">—</p>
+      <div class="modal__actions">
+        <a href="#" class="btn btn-whatsapp modal__wa-link" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Inquire on WhatsApp
+        </a>
+        <a href="contact.html" class="btn btn-outline-navy">Request a Callback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<a href="https://wa.me/919047373373?text=Hi%2C%20I%27m%20interested%20in%20a%20property%20from%20Sell%20Widely." target="_blank" class="whatsapp-fab" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script src="scripts.js"></script>
+</body>
+</html>
